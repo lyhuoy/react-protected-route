@@ -8,7 +8,7 @@ export default function Login() {
           fontSize: "56px",
         }}
       >
-        This is a fucking login page with{" "}
+        This is a login page with
         <span
           style={{
             fontSize: "56px",
